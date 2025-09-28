@@ -1,0 +1,132 @@
+:root {
+    --main-color: rgb(15, 49, 78);
+    --second-color: rgb(234, 234, 234);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    border: none;
+    list-style: none;
+    font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--second-color);
+    font-size: 24px;
+    letter-spacing: 2px;
+    line-height: 1.5;
+}
+
+h3 {
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+header {
+    align-items: center;
+}
+
+.header-container {
+    margin: 20px;
+    letter-spacing: 2px;
+}
+
+.header-container h1 {
+    padding-bottom: 10px;
+}
+
+.header-container h3 {
+    text-align: center;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    position: relative;
+    width: 100%;
+    border-top: 3px solid var(--main-color);
+}
+
+.skills-experience {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.experience {
+    border-bottom: 2px dashed var(--main-color);
+}
+
+.education-portfolio {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.portfolio {
+    border-bottom: 2px dashed var(--main-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.portfolio a {
+    border-radius: 10px;
+    background-color: #2B4074;
+}
+
+.summary {
+    border-bottom: 2px dashed var(--main-color);
+}
+
+.contacts {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.contacts a {
+    padding: 10px;
+}
+
+@media only screen and (max-width: 767px) {
+    body {
+        font-size: 20px;
+    }
+    .skills, .education {
+        width: calc(100% - 22px);
+        padding: 10px;
+        border-bottom: 2px dashed var(--main-color);
+    }
+    .experience, .portfolio {
+        width: calc(100% - 22px);
+        padding: 10px;
+    }
+    .summary {
+        padding: 10px;
+    }
+}
+
+@media only screen and (min-width: 768px) {
+    .skills, .education {
+        width: calc(50% - 42px);
+        padding: 20px;
+        border-right: 2px dashed var(--main-color);
+        border-bottom: 2px dashed var(--main-color);
+    }
+    .experience, .portfolio {
+        width: calc(50% - 42px);
+        padding: 20px;
+    }
+    .summary {
+        padding: 20px;
+    }
+}
